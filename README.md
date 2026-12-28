@@ -1,13 +1,13 @@
-# Atividade Avaliativa 02 — Criptografia em C
+# Criptografia em C
 
 Projeto desenvolvido para a disciplina de **Algoritmo e Pensamento Computacional**, sob orientação do **Prof. Francisco de Assis Cavallaro**.
 
 ---
 
-## Integrantes do grupo
-Andrey Azevedo Veloso RGM 500611944
+## Desenvolvido por
+Andrey Azevedo Veloso 
 
-Brenno Lima do Vale RGM 50065149
+Brenno Lima do Vale 
 
 ---
 
